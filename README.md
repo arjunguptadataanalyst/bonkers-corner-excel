@@ -16,6 +16,12 @@ How much profit did each ₹100 of net sales generate? In this simulation, regul
 
 Black Friday generated the most net sales of the seven promotions. It also recorded 180 loss-making transactions, or 2.17% of its volume. The rate for regular sales was 0.09%. I would check which product categories contributed the most losses before changing discount levels. The product mix and duration of each campaign could also affect these results.
 
+## Dashboard preview
+
+This static preview uses all six chart series saved in the Excel dashboard. Use the workbook for interactive filters.
+
+![Bonkers Corner Excel dashboard recreation with 74,625 transactions and monthly, product and campaign comparisons.](bonkers-dashboard.png)
+
 ## Explore the dashboard
 
 1. Open [Bonkers Project.xlsx](Bonkers%20Project.xlsx) in desktop Excel and select **Dashboard**. Clear the Year, Product Size, Quarter and Customer Gender slicers.
