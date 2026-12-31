@@ -29,6 +29,10 @@ This screenshot shows the Excel dashboard with all four slicers visible. Open th
 3. Select a year and quarter. Compare revenue by month, product category, time of day and state. Then use the platform and campaign charts to examine the same selection.
 4. Open **Pivot Tables** for the 12 summaries behind the six charts and headline figures. **Raw Data** contains the transaction records.
 
+## Practise with the raw data
+
+This workbook is the finished project. To do the whole job yourself, [download the Bonkers Corner raw data on Kaggle](https://www.kaggle.com/datasets/arjunguptadatanalyst/bonkers-corner-sales-dataset-excel-dashboard). It has the 75,000 uncleaned rows with duplicates, gaps and untidy text, plus the cleaned file and this dashboard, so you can clean the data first and then check your totals against mine. If you get stuck, [this Python notebook](https://www.kaggle.com/code/arjunguptadatanalyst/bonkers-corner-clean-raw-sales-data-in-python) cleans the raw file step by step and reaches the same totals. More [free practice datasets](https://arjunguptadataanalyst.github.io/datasets.html) are on my portfolio.
+
 ## Reproduce the campaign comparison
 
 The chart above is a separate calculation from the workbook rows. The dashboard's campaign chart measures total discount. Its product chart averages transaction margins. To measure profit per rupee of sales for each campaign, I divided **total profit by total net sales** within each group.
@@ -36,3 +40,7 @@ The chart above is a separate calculation from the workbook rows. The dashboard'
 Create a PivotTable from `'Raw Data'!A1:AA74626`. Put **Campaign** in Rows, then sum **Net Sales** and **Profit** in Values. Divide each campaign’s profit total by its net sales total. To count losses, filter **Transaction Status** to **Loss-Making** and count the rows in each campaign. [campaigns.csv](campaigns.csv) contains all eight results for comparison.
 
 This personal project uses simulated Indian retail transactions. The figures describe the exercise and make no claim about the brand’s actual financial performance. The public workbook preserves the dashboard, source rows and PivotTables with local folder metadata removed.
+
+## How to cite
+
+Gupta, A. (2026). *Bonkers Corner Sales Dataset + Excel Dashboard* [Data set]. Kaggle. https://www.kaggle.com/datasets/arjunguptadatanalyst/bonkers-corner-sales-dataset-excel-dashboard

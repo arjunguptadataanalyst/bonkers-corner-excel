@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this project or its data, please cite it as below."
+title: "Bonkers Corner Sales Dataset + Excel Dashboard"
+type: dataset
+authors:
+  - family-names: Gupta
+    given-names: Arjun
+    alias: Arjun Analyst
+    website: "https://arjunguptadataanalyst.github.io/"
+date-released: "2026-12-31"
+url: "https://www.kaggle.com/datasets/arjunguptadatanalyst/bonkers-corner-sales-dataset-excel-dashboard"
+repository-code: "https://github.com/arjunguptadataanalyst/bonkers-corner-excel"
+abstract: "Simulated Indian streetwear orders from January 2024 to December 2025, as raw data and as a finished Excel sales dashboard. It contains no real Bonkers Corner data."
+keywords:
+  - excel dashboard
+  - data cleaning
+  - retail analytics
+  - simulated data
