@@ -29,6 +29,10 @@ This screenshot shows the Excel dashboard with all four slicers visible. Open th
 3. Select a year and quarter. Compare revenue by month, product category, time of day and state. Then use the platform and campaign charts to examine the same selection.
 4. Open **Pivot Tables** for the 12 summaries behind the six charts and headline figures. **Raw Data** contains the transaction records.
 
+## Practise with the raw data
+
+This workbook is the finished project. To do the whole job yourself, [download the Bonkers Corner raw data on Kaggle](https://www.kaggle.com/datasets/arjunguptadatanalyst/bonkers-corner-sales-dataset-excel-dashboard). It has the 75,000 uncleaned rows with duplicates, gaps and untidy text, plus the cleaned file and this dashboard, so you can clean the data first and then check your totals against mine. More [free practice datasets](https://arjunguptadataanalyst.github.io/datasets.html) are on my portfolio.
+
 ## Reproduce the campaign comparison
 
 The chart above is a separate calculation from the workbook rows. The dashboard's campaign chart measures total discount. Its product chart averages transaction margins. To measure profit per rupee of sales for each campaign, I divided **total profit by total net sales** within each group.
