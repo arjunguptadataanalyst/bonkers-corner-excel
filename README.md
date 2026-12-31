@@ -31,7 +31,7 @@ This screenshot shows the Excel dashboard with all four slicers visible. Open th
 
 ## Practise with the raw data
 
-This workbook is the finished project. To do the whole job yourself, [download the Bonkers Corner raw data on Kaggle](https://www.kaggle.com/datasets/arjunguptadatanalyst/bonkers-corner-sales-dataset-excel-dashboard). It has the 75,000 uncleaned rows with duplicates, gaps and untidy text, plus the cleaned file and this dashboard, so you can clean the data first and then check your totals against mine. More [free practice datasets](https://arjunguptadataanalyst.github.io/datasets.html) are on my portfolio.
+This workbook is the finished project. To do the whole job yourself, [download the Bonkers Corner raw data on Kaggle](https://www.kaggle.com/datasets/arjunguptadatanalyst/bonkers-corner-sales-dataset-excel-dashboard). It has the 75,000 uncleaned rows with duplicates, gaps and untidy text, plus the cleaned file and this dashboard, so you can clean the data first and then check your totals against mine. If you get stuck, [this Python notebook](https://www.kaggle.com/code/arjunguptadatanalyst/bonkers-corner-clean-raw-sales-data-in-python) cleans the raw file step by step and reaches the same totals. More [free practice datasets](https://arjunguptadataanalyst.github.io/datasets.html) are on my portfolio.
 
 ## Reproduce the campaign comparison
 
