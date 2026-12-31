@@ -40,3 +40,7 @@ The chart above is a separate calculation from the workbook rows. The dashboard'
 Create a PivotTable from `'Raw Data'!A1:AA74626`. Put **Campaign** in Rows, then sum **Net Sales** and **Profit** in Values. Divide each campaign’s profit total by its net sales total. To count losses, filter **Transaction Status** to **Loss-Making** and count the rows in each campaign. [campaigns.csv](campaigns.csv) contains all eight results for comparison.
 
 This personal project uses simulated Indian retail transactions. The figures describe the exercise and make no claim about the brand’s actual financial performance. The public workbook preserves the dashboard, source rows and PivotTables with local folder metadata removed.
+
+## How to cite
+
+Gupta, A. (2026). *Bonkers Corner Sales Dataset + Excel Dashboard* [Data set]. Kaggle. https://www.kaggle.com/datasets/arjunguptadatanalyst/bonkers-corner-sales-dataset-excel-dashboard
