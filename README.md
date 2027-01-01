@@ -43,4 +43,4 @@ This personal project uses simulated Indian retail transactions. The figures des
 
 ## How to cite
 
-Gupta, A. (2026). *Bonkers Corner Sales Dataset + Excel Dashboard* [Data set]. Kaggle. https://www.kaggle.com/datasets/arjunguptadatanalyst/bonkers-corner-sales-dataset-excel-dashboard
+Gupta, A. (2026). *Bonkers Corner Sales Dataset + Excel Dashboard* [Data set]. Kaggle. https://doi.org/10.34740/kaggle/dsv/25518917

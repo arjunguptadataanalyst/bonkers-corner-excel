@@ -8,6 +8,7 @@ authors:
     alias: Arjun Analyst
     website: "https://arjunguptadataanalyst.github.io/"
 date-released: "2026-12-31"
+doi: 10.34740/kaggle/dsv/25518917
 url: "https://www.kaggle.com/datasets/arjunguptadatanalyst/bonkers-corner-sales-dataset-excel-dashboard"
 repository-code: "https://github.com/arjunguptadataanalyst/bonkers-corner-excel"
 abstract: "Simulated Indian streetwear orders from January 2024 to December 2025, as raw data and as a finished Excel sales dashboard. It contains no real Bonkers Corner data."
